@@ -1,11 +1,5 @@
 terraform {
-  required_version = ">= 0.14"
+  required_version = ">= 1.4"
 
-  cloud {
-    organization = "weights-and-biases"
-
-    workspaces {
-      name = "terraform-google-wandb-public-dns"
-    }
-  }
+  backend "local" {}
 }
